@@ -1,59 +1,71 @@
 <h1 align="center">👋 Hi, I'm Syed Murtaza Ali</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=61DAFB&width=435&lines=Front-End+Developer;Creative+Technologist;Learning+Backend+Development;I+Love+to+Code+%26+Create!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=61DAFB&width=520&lines=Full+Stack+Developer;AI+Agents+%26+LLM+Workflows;Computer+Vision+(YOLO);Building+Scalable+SaaS+Products!" alt="Typing SVG" />
 </p>
 
 ---
 
-## 🧠 About Me  
+## 🧠 About Me
 
-- 🎨 Front-End Developer passionate about bringing designs to life  
-- ⚛️ Skilled with **React.js** and **Next.js**  
-- 🧪 Love experimenting with creative UI/UX and web animations  
-- 💻 **Languages I use:** JavaScript (Learning Backend with Node.js & APIs)  
-- 🚀 Always pushing creative limits in web development  
+- 💼 **Full Stack Developer** with 2+ years of experience building production SaaS products and integrating AI into them
+- 🤖 Building **AI Agents**, multi-provider LLM workflows (**OpenAI, Gemini, Anthropic, DeepSeek**), and **YOLO-based computer vision** systems
+- ⚙️ Experienced across **Next.js, Node.js (Fastify/NestJS), ASP.NET, FastAPI**, and real-time systems (**WebSockets, WebRTC**)
+- 🗄️ Designing scalable backends with **PostgreSQL, MySQL, SQL Server, Redis**, message queues (**RabbitMQ, Kafka, BullMQ**), and **Docker**
+- 📍 Based in **Karachi, Pakistan** | Open to building reliable, maintainable, high-impact software
 
 ---
 
-## 🚀 Tech Stack  
+## 🚀 Featured Project
+
+### **IntelliTrade — AI-Powered Brokerage SaaS**
+> `Node.js` `TypeScript` `Fastify` `PostgreSQL` `Prisma` `BullMQ` `Redis` `Docker`
+
+- Multi-tenant B2B brokerage platform that extracts trading intent from unstructured emails using **Google Gemini & OpenAI APIs** with confidence scoring.
+- Features a **4-strategy matching engine** (Exact, Split, Fuzzy, Negotiation) and an **8-step async email ingestion pipeline** powered by BullMQ & Redis.
+- Secured with strict multi-tenant isolation (`Prisma` middleware + `AsyncLocalStorage`), dual-token JWT rotation, and **AES-256-GCM** encryption.
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,nodejs,express,mongodb,git,github,vscode,figma" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cs,react,nextjs,redux,html,css,nodejs,express,nestjs,dotnet,fastapi" alt="Languages & Frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,rabbitmq,kafka,docker,nginx,githubactions,git,github,vscode" alt="Databases, Messaging & DevOps" />
 </p>
 
 ---
 
-## 🐍 GitHub Contribution Graph  
+## 🐍 GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=murtazaalipk&theme=react-dark&area=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=murtaza-54&theme=react-dark&area=true" alt="Contribution Graph" />
 </p>
 
 ---
 
-## 📊 GitHub Stats  
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=murtazaalipk&show_icons=true&theme=react&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=murtaza-54&show_icons=true&theme=react&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=murtazaalipk&theme=react&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🏆 GitHub Trophies  
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=murtazaalipk&theme=darkhub&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=murtaza-54&theme=react&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 📫 Connect with Me  
+## 🏆 GitHub Trophies
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=murtaza-54&theme=darkhub&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+</p>
+
+---
+
+## 📫 Connect with Me
 
 <table align="center">
   <tr>
@@ -64,7 +76,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/murtazaalipk" target="_blank">
+      <a href="https://github.com/murtaza-54" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" />
         <br/>GitHub
       </a>
@@ -75,15 +87,21 @@
         <br/>X
       </a>
     </td>
+    <td align="center">
+      <a href="mailto:syedmurtazaaliofficial@gmail.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="40" height="40" />
+        <br/>Email
+      </a>
+    </td>
   </tr>
 </table>
 
 ---
 
-## 👁️‍🗨️ Visitor Counter  
+## 👁️‍🗨️ Visitor Counter
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=murtazaalipk&style=for-the-badge&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=murtaza-54&style=for-the-badge&color=blue" />
 </p>
 
 ---
